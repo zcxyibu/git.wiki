@@ -4,8 +4,8 @@
 `git add .`
 `git add README.md`
 ### 创建本地仓库用户
-> `git config --global user.name “zach”`
-> `git config --global user.email “zcxyibu@126.com”`
+`git config --global user.name “zach”`
+`git config --global user.email “zcxyibu@126.com”`
 ### 提交到本地仓库
 `git commit -m "注释语句"`
 ### 本地仓库关联到github
