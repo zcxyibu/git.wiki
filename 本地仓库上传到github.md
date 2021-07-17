@@ -1,5 +1,5 @@
 ### 创建本地git仓库
-``git init
+`git init`
 ### 将文件添加到仓库
 git add .
 git add README.md
