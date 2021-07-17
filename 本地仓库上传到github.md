@@ -1,7 +1,8 @@
 ### 创建本地git仓库
 `git init`
 ### 将文件添加到仓库
-`git add .` 
+`git add .`        
+
 `git add README.md`
 ### 创建本地仓库用户
 `git config --global user.name “zach”` 
