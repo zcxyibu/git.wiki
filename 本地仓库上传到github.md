@@ -1,10 +1,10 @@
 ### 创建本地git仓库
 `git init`
 ### 将文件添加到仓库
-> `git add .`
-> `git add README.md`
+`git add .` 
+`git add README.md`
 ### 创建本地仓库用户
-`git config --global user.name “zach”`
+`git config --global user.name “zach”` 
 `git config --global user.email “zcxyibu@126.com”`
 ### 提交到本地仓库
 `git commit -m "注释语句"`
